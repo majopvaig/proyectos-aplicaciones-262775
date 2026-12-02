@@ -1,0 +1,52 @@
+<html>
+
+<head>
+    <title>A simple page</title>
+</head>
+
+<body>
+    <section id="seccion1">
+        <p name="parrafo1" class="parrafoBonito"><a>link</a> Un parrafo</p>
+        <p class="parrafoBonito">Segundo parrafo</p>
+    </section>
+
+    <section id="seccion2" class="bonita">
+        <img src="">
+        <p class="parrafoBonito">Tercer parrafo</p>
+    </section>
+
+    <script>
+        let secciones = document.getElementsByTagName("section");
+        console.log(secciones);
+
+        let parrafo1 = document.getElementsByName('parrafo1');
+        console.log(parrafo1)
+
+        let seccion2 = document.getElementById("seccion2");
+        console.log(seccion2)
+
+        let element = document.createElement("p");
+        let texto = document.createTextNode("Hola Mundo, estoy creadon contenido de forma dinamica");
+        element.appendChild(texto);
+        document.body.appendChild(element);
+
+        let parrafo = document.createElement("p");
+        let textoParrafo = document.createTextNode("Hola desde mi párrafo dinámico");
+        parrafo.appendChild(textoParrafo);
+        document.body.appendChild(parrafo);
+        let parrafo2 = document.createElement("p");
+        let textoG = document.createTextNode("esa amiga q le re gusta el satosugu/goge: me re gusta el satosugu/goge");
+        parrafo.appendChild(textoG);
+        document.body.appendChild(parrfo);
+        document.body.style.backgroundColor = 'lightblue';
+        document.body.appendChild(parrafo);
+        let parrafo3 = document.createElement("p");
+        let textoAE = document.createTextNode("esa amiga q le re gusta el asheiji: me re gusta el asheiji");
+        parrafo.appendChild(textoAE);
+        document.body.appendChild(textoAE);
+
+    </script>
+
+</body>
+
+</html>
